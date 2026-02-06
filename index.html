@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Content Generator for Social Media</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Content Generator for Social Media</h1>
+    <form id="contentForm">
+      <label for="topic">Enter Topic or Description:</label>
+      <input type="text" id="topic" name="topic" placeholder="e.g., Healthy eating" required>
+
+      <label for="type">Select Content Type:</label>
+      <select id="type" name="type" required>
+        <option value="">-- Choose Type --</option>
+        <option value="captions">Captions</option>
+        <option value="hashtags">Hashtags</option>
+        <option value="ideas">Post Ideas</option>
+      </select>
+
+      <button type="submit">Generate</button>
+    </form>
+
+    <div id="loading" class="hidden">
+      <p>Generating content...</p>
+    </div>
+
+    <div id="output" class="hidden">
+      <h2>Generated Content:</h2>
+      <pre id="contentDisplay"></pre>
+    </div>
+
+    <div id="error" class="hidden">
+      <p id="errorMessage"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
